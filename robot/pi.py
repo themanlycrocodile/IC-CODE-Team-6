@@ -29,6 +29,7 @@ class Robot(RobotBase):
     def __init__(self, team_id):
         super().__init__(team_id)
         ### Initialization/Start Up
+        print("diasdfa")
         pass
 
         ### Socket Receive Thread
